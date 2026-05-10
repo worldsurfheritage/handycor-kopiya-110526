@@ -1330,7 +1330,7 @@ export default function HomePage() {
         body="Our ocean animal lights are designed not only to illuminate a space, but to become a recognizable interior feature. Sharks, whales, rays and other ocean-inspired forms work especially well in restaurants, cafés, surf bars and coastal hospitality interiors."
         cta="Request Lighting Proposal"
         ctaHref="/contact"
-        imgSrc="/products/p2.jpg"
+        imgSrc="/products/ocean-lights-v2.jpg"
         imgLabel="Ocean Animal Light · Restaurant · Café Interior"
         reverse
         bg="#FFFFFF"
