@@ -378,7 +378,7 @@ function ProductLines() {
       cta: "Explore The Dusty Quiver",
       href: "https://worldsurfheritage.com",
       external: true,
-      img: "/products/p4.jpg",
+      img: "/products/dusty-quiver-hero.jpg",
       label: "Decorative Surfboard · Coastal Interior",
     },
   ];
