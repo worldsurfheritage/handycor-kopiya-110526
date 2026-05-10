@@ -42,7 +42,7 @@ export default function ContactPage() {
       <SEO
         title="Contact Handycor — B2B Proposals & Custom Orders"
         description="Request a B2B proposal for custom coastal decor, ocean lighting or surfboard shower panels. We ship internationally and work with hotels, restaurants and properties."
-        canonical="https://handycor.store/contact"
+        canonical="https://probing-salute424.runable.site/contact"
       />
       <div style={{ maxWidth: 900, margin: "0 auto", padding: "60px 24px" }}>
         {/* Header */}

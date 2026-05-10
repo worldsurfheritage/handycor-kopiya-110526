@@ -13,9 +13,9 @@ const LOCAL_BUSINESS_SCHEMA = {
   "@type": "LocalBusiness",
   "name": "Handycor",
   "description": "Handmade coastal decor for hotels, resorts and vacation rentals. Decorative surfboards, ocean animal lighting and surfboard shower panels — handcrafted in Ukraine, shipped worldwide.",
-  "url": "https://handycor.store",
-  "logo": "https://handycor.store/handycor-logo.jpg",
-  "image": "https://handycor.store/og-image.png",
+  "url": "https://probing-salute424.runable.site",
+  "logo": "https://probing-salute424.runable.site/handycor-logo.jpg",
+  "image": "https://probing-salute424.runable.site/og-image.png",
   "email": "info@handycor.store",
   "address": {
     "@type": "PostalAddress",
@@ -43,7 +43,7 @@ const LOCAL_BUSINESS_SCHEMA = {
         "itemOffered": {
           "@type": "Product",
           "name": "Ocean Lights — Ocean Animal Lighting",
-          "url": "https://handycor.store/ocean-lighting"
+          "url": "https://probing-salute424.runable.site/ocean-lighting"
         }
       },
       {
@@ -51,7 +51,7 @@ const LOCAL_BUSINESS_SCHEMA = {
         "itemOffered": {
           "@type": "Product",
           "name": "Surf Life — Surfboard Shower Panels",
-          "url": "https://handycor.store/shower-panels"
+          "url": "https://probing-salute424.runable.site/shower-panels"
         }
       }
     ]

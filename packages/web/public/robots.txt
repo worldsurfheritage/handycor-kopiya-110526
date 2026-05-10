@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://handycor.store/sitemap.xml
+Sitemap: https://probing-salute424.runable.site/sitemap.xml

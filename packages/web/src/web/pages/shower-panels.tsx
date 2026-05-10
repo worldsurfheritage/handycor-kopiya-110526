@@ -27,16 +27,16 @@ export default function ShowerPanelsPage() {
       <SEO
         title="Surf Life — Surfboard Shower Panels for Coastal Properties | Handycor"
         description="Custom wall-mounted surfboard shower panels for outdoor showers, pool areas, beach houses and boutique hotels. Handmade, international shipping."
-        canonical="https://handycor.store/shower-panels"
-        ogImage="https://handycor.store/products/p18.jpg"
+        canonical="https://probing-salute424.runable.site/shower-panels"
+        ogImage="https://probing-salute424.runable.site/products/p18.jpg"
         schema={{
           "@context": "https://schema.org",
           "@type": "Product",
           "name": "Surf Life — Surfboard Shower Panels Collection",
           "description": "Custom wall-mounted surfboard shower panels for outdoor showers, pool areas, beach houses and boutique hotels. Handpainted, weatherproof, made to measure.",
-          "image": "https://handycor.store/products/p18.jpg",
+          "image": "https://probing-salute424.runable.site/products/p18.jpg",
           "brand": { "@type": "Brand", "name": "Handycor" },
-          "url": "https://handycor.store/shower-panels",
+          "url": "https://probing-salute424.runable.site/shower-panels",
           "offers": {
             "@type": "Offer",
             "availability": "https://schema.org/InStock",
