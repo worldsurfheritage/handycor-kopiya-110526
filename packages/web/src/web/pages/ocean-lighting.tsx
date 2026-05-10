@@ -13,7 +13,7 @@ function FadeSection({ children, style = {} }: { children: React.ReactNode; styl
 }
 
 const gallery = [
-  { src: "/products/p1.jpg", label: "Ocean Animal Light — Restaurant Interior" },
+  { src: "/products/ocean-lights-v2.jpg", label: "Ocean Animal Light — Restaurant Interior" },
   { src: "/products/p2.jpg", label: "Café — Coastal Lighting" },
   { src: "/products/p10.jpg", label: "Surf Bar — Ocean Themed Lighting" },
   { src: "/products/p11.jpg", label: "Hospitality Interior — Ocean Decor" },
@@ -35,13 +35,13 @@ export default function OceanLightingPage() {
         title="Ocean Lights — Handcrafted Ocean Animal Lighting | Handycor"
         description="Handmade shark, whale, ray and ocean-inspired lighting for restaurants, cafés and coastal hospitality spaces. Custom orders, worldwide delivery."
         canonical="https://probing-salute424.runable.site/ocean-lighting"
-        ogImage="https://probing-salute424.runable.site/products/p1.jpg"
+        ogImage="https://probing-salute424.runable.site/products/ocean-lights-v2.jpg"
         schema={{
           "@context": "https://schema.org",
           "@type": "Product",
           "name": "Ocean Lights — Ocean Animal Lighting Collection",
           "description": "Handmade shark, whale, manta ray and ocean-inspired chandeliers and pendant lights for restaurants, beach clubs and coastal hospitality spaces. Custom sizes and species available.",
-          "image": "https://probing-salute424.runable.site/products/p1.jpg",
+          "image": "https://probing-salute424.runable.site/products/ocean-lights-v2.jpg",
           "brand": { "@type": "Brand", "name": "Handycor" },
           "url": "https://probing-salute424.runable.site/ocean-lighting",
           "offers": {
@@ -78,7 +78,7 @@ export default function OceanLightingPage() {
             </div>
             <div>
               <img
-                src="/products/p1.jpg"
+                src="/products/ocean-lights-v2.jpg"
                 alt="Ocean Animal Lighting"
                 style={{ width: "100%", height: 460, objectFit: "cover", borderRadius: 16 }}
               />
