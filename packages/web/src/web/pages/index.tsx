@@ -1,3 +1,4 @@
+import React from "react";
 import { Link } from "wouter";
 import { useFadeIn } from "../hooks/useFadeIn";
 import SEO from "../components/SEO";
@@ -1137,6 +1138,94 @@ function About() {
 }
 
 // ─── Final CTA ──────────────────────────────────────────────────────────────
+// ─── FAQ ─────────────────────────────────────────────────────────────────────
+const FAQS = [
+  {
+    q: "What types of businesses order from Handycor?",
+    a: "Hotels, boutique resorts, Airbnb superhosts, vacation rental managers, restaurants, beach clubs, surf shops, interior designers and property developers. We work exclusively on B2B orders.",
+  },
+  {
+    q: "Can I order custom sizes or designs?",
+    a: "Yes. All three collections accept custom orders — dimensions, color palette, design motifs and branding can be adapted to your specific project requirements.",
+  },
+  {
+    q: "Do you ship internationally?",
+    a: "Yes. Handycor ships to any country worldwide. Every piece is carefully packaged to protect handcrafted work during transit.",
+  },
+  {
+    q: "How do I get a quote or proposal?",
+    a: "Fill out the B2B inquiry form on our Contact page. Describe your project, space and product interest — we will respond with a proposal direction.",
+  },
+  {
+    q: "Where are products made?",
+    a: "All Handycor products are handcrafted in Ukraine by skilled artisans. Each piece is unique and made to order.",
+  },
+  {
+    q: "What is the price range?",
+    a: "Pricing depends on size, complexity and quantity. We operate in the premium handcraft segment. B2B proposals with pricing are provided after reviewing your project details.",
+  },
+];
+
+function FAQ() {
+  const ref = useFadeIn();
+  const [open, setOpen] = React.useState<number | null>(null);
+
+  return (
+    <section ref={ref} className="fade-in" style={{ backgroundColor: "#FFFFFF", padding: "100px 24px" }}>
+      <div style={{ maxWidth: 800, margin: "0 auto" }}>
+        <div style={{ textAlign: "center", marginBottom: 56 }}>
+          <div style={{ fontSize: 12, fontWeight: 600, letterSpacing: "0.12em", textTransform: "uppercase", color: "#B8754D", marginBottom: 14 }}>
+            FAQ
+          </div>
+          <h2 className="font-display" style={{ fontSize: "clamp(28px, 3.5vw, 44px)", fontWeight: 500, color: "#1F1F1F" }}>
+            Common questions
+          </h2>
+        </div>
+
+        <div style={{ display: "flex", flexDirection: "column", gap: 0 }}>
+          {FAQS.map((faq, i) => (
+            <div
+              key={i}
+              style={{
+                borderTop: "1px solid #E5DED2",
+                borderBottom: i === FAQS.length - 1 ? "1px solid #E5DED2" : "none",
+              }}
+            >
+              <button
+                onClick={() => setOpen(open === i ? null : i)}
+                style={{
+                  width: "100%",
+                  textAlign: "left",
+                  background: "none",
+                  border: "none",
+                  padding: "24px 0",
+                  cursor: "pointer",
+                  display: "flex",
+                  justifyContent: "space-between",
+                  alignItems: "center",
+                  gap: 16,
+                }}
+              >
+                <span style={{ fontSize: 17, fontWeight: 500, color: "#1F1F1F", lineHeight: 1.4 }}>
+                  {faq.q}
+                </span>
+                <span style={{ fontSize: 22, color: "#B8754D", flexShrink: 0, transition: "transform 0.2s", transform: open === i ? "rotate(45deg)" : "none" }}>
+                  +
+                </span>
+              </button>
+              {open === i && (
+                <p style={{ fontSize: 16, color: "#6D6A64", lineHeight: 1.75, paddingBottom: 24, margin: 0 }}>
+                  {faq.a}
+                </p>
+              )}
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function FinalCTA() {
   return (
     <Section
@@ -1260,6 +1349,7 @@ export default function HomePage() {
       <Reviews />
       <Process />
       <About />
+      <FAQ />
       <FinalCTA />
     </div>
   );
