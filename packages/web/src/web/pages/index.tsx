@@ -368,7 +368,7 @@ function ProductLines() {
       desc: "Handmade lighting inspired by sharks, whales, rays and ocean life — created for restaurants, cafés and memorable coastal interiors.",
       cta: "Explore Ocean Lights",
       href: "/ocean-lighting",
-      img: "/products/ocean-lights-hero.jpg",
+      img: "",
       label: "Ocean Animal Lighting · Restaurant Interior",
     },
     {
