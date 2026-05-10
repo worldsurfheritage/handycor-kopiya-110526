@@ -36,6 +36,27 @@ export default function OceanLightingPage() {
         description="Handmade shark, whale, ray and ocean-inspired lighting for restaurants, cafés and coastal hospitality spaces. Custom orders, worldwide delivery."
         canonical="https://handycor.store/ocean-lighting"
         ogImage="https://handycor.store/products/p1.jpg"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Ocean Lights — Ocean Animal Lighting Collection",
+          "description": "Handmade shark, whale, manta ray and ocean-inspired chandeliers and pendant lights for restaurants, beach clubs and coastal hospitality spaces. Custom sizes and species available.",
+          "image": "https://handycor.store/products/p1.jpg",
+          "brand": { "@type": "Brand", "name": "Handycor" },
+          "url": "https://handycor.store/ocean-lighting",
+          "offers": {
+            "@type": "Offer",
+            "availability": "https://schema.org/InStock",
+            "priceCurrency": "USD",
+            "seller": { "@type": "Organization", "name": "Handycor" }
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "5.0",
+            "reviewCount": "900",
+            "bestRating": "5"
+          }
+        }}
       />
       {/* Hero */}
       <div style={{ backgroundColor: "#FAF7F1", paddingTop: 120, paddingBottom: 80, paddingLeft: 24, paddingRight: 24 }}>

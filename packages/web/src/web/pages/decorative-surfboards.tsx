@@ -27,6 +27,27 @@ export default function DecorativeSurfboardsPage() {
         description="Handcrafted decorative surfboards inspired by real surf history. 53 designs for interiors, lobbies, restaurants and coastal spaces. Ships worldwide."
         canonical="https://handycor.store/decorative-surfboards"
         ogImage="https://handycor.store/products/p4.jpg"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "The Dusty Quiver — Decorative Surfboards Collection",
+          "description": "Handcrafted decorative surfboards inspired by real surf history. 53 designs for hotel lobbies, restaurants, surf shops and coastal interiors. Custom dimensions available.",
+          "image": "https://handycor.store/products/p4.jpg",
+          "brand": { "@type": "Brand", "name": "Handycor" },
+          "url": "https://worldsurfheritage.com",
+          "offers": {
+            "@type": "Offer",
+            "availability": "https://schema.org/InStock",
+            "priceCurrency": "USD",
+            "seller": { "@type": "Organization", "name": "Handycor" }
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "5.0",
+            "reviewCount": "900",
+            "bestRating": "5"
+          }
+        }}
       />
       {/* Hero */}
       <div style={{ backgroundColor: "#FAF7F1", paddingTop: 120, paddingBottom: 80, paddingLeft: 24, paddingRight: 24 }}>

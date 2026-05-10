@@ -5,9 +5,66 @@ interface SEOProps {
   description: string;
   canonical?: string;
   ogImage?: string;
+  schema?: object;
 }
 
-export default function SEO({ title, description, canonical, ogImage }: SEOProps) {
+const LOCAL_BUSINESS_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Handycor",
+  "description": "Handmade coastal decor for hotels, resorts and vacation rentals. Decorative surfboards, ocean animal lighting and surfboard shower panels — handcrafted in Ukraine, shipped worldwide.",
+  "url": "https://handycor.store",
+  "logo": "https://handycor.store/handycor-logo.jpg",
+  "image": "https://handycor.store/og-image.png",
+  "email": "info@handycor.store",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "UA"
+  },
+  "areaServed": "Worldwide",
+  "priceRange": "$$",
+  "sameAs": [
+    "https://www.etsy.com/shop/Handycor"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Handycor Collections",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "name": "The Dusty Quiver — Decorative Surfboards",
+          "url": "https://worldsurfheritage.com"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "name": "Ocean Lights — Ocean Animal Lighting",
+          "url": "https://handycor.store/ocean-lighting"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Product",
+          "name": "Surf Life — Surfboard Shower Panels",
+          "url": "https://handycor.store/shower-panels"
+        }
+      }
+    ]
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "900",
+    "bestRating": "5"
+  }
+};
+
+export default function SEO({ title, description, canonical, ogImage, schema }: SEOProps) {
   useEffect(() => {
     document.title = title;
 
@@ -44,7 +101,20 @@ export default function SEO({ title, description, canonical, ogImage }: SEOProps
       setMeta("og:image", ogImage, true);
       setMeta("twitter:image", ogImage);
     }
-  }, [title, description, canonical, ogImage]);
+
+    // Inject LocalBusiness schema on every page
+    const schemaData = schema || LOCAL_BUSINESS_SCHEMA;
+    const schemaId = "schema-org-json-ld";
+    let schemaEl = document.getElementById(schemaId);
+    if (!schemaEl) {
+      schemaEl = document.createElement("script");
+      schemaEl.setAttribute("type", "application/ld+json");
+      schemaEl.id = schemaId;
+      document.head.appendChild(schemaEl);
+    }
+    schemaEl.textContent = JSON.stringify(schemaData);
+
+  }, [title, description, canonical, ogImage, schema]);
 
   return null;
 }
