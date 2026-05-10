@@ -359,7 +359,7 @@ function ProductLines() {
       desc: "Wall-mounted shower panels shaped like surfboards for outdoor showers, pool areas, beach houses, boutique hotels and vacation rentals.",
       cta: "Explore Surf Life",
       href: "/surf-life",
-      img: "/products/p18.jpg",
+      img: "/products/surf-life-hero.jpg",
       label: "Surfboard Shower Panel · Outdoor Shower",
     },
     {
