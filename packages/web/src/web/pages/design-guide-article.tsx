@@ -61,19 +61,19 @@ const articles: Record<string, {
     content: [
       {
         heading: "A new category in hospitality design",
-        body: "Surfboard shower panels occupy a unique space between functional architecture and wall art. They provide privacy screening, define the shower zone, and deliver the visual impact of a large-format artwork — all in one piece. That's a rare combination in exterior design.",
+        body: "Surfboard panels combine architectural function and wall art: privacy screening, zone definition and visual accent — all in one piece.",
       },
       {
         heading: "What makes them work",
-        body: "The surfboard shape carries immediate coastal associations — sun, water, freedom. It communicates the spirit of a place before a guest even reads the hotel brochure. When positioned in an outdoor shower, it frames the space and gives guests something genuinely beautiful to experience.",
+        body: "The surfboard shape carries immediate coastal associations — sun, water, freedom. It frames the space and gives guests something genuinely beautiful to experience.",
       },
       {
         heading: "Custom options for B2B projects",
-        body: "For hospitality projects we offer full customisation: dimensions from standard longboard (9ft) to oversized statement pieces (12ft+), hand-painted designs matched to your property palette, and optional branding integration. Minimum order for B2B projects is 3 panels.",
+        body: "Dimensions from standard longboard (80 inches) to larger statement pieces (10 feet+), hand-painted designs matched to your property palette, and optional branding integration. Minimum order for B2B projects is 3 panels.",
       },
       {
         heading: "Installation & logistics",
-        body: "Panels ship flat-packed on custom timber frames. Installation requires basic carpentry — panels mount to any solid wall or freestanding timber/steel frame. We supply full installation documentation and can connect you with approved installers in most markets.",
+        body: "Panels are supplied without shower equipment. They mount to any solid wall or freestanding timber or steel frame. Full installation documentation and support included.",
       },
     ],
     relatedSlugs: ["outdoor-shower-ideas", "airbnb-vacation-rental-decor"],
