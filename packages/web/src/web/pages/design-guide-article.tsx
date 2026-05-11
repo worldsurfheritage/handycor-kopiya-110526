@@ -145,19 +145,19 @@ const articles: Record<string, {
     content: [
       {
         heading: "The thumbnail problem",
-        body: "Your Airbnb listing wins or loses on its cover photo. Guests make initial decisions in under 2 seconds while scrolling. Properties with a single, strong visual element — something that reads as unique and carefully chosen — consistently outperform properties with generic coastal decor.",
+        body: "Your listing wins or loses on its cover photo. Guests make initial decisions in under 2 seconds. Properties with one strong visual element consistently outperform properties with generic coastal decor.",
       },
       {
         heading: "What handcrafted pieces communicate",
-        body: "A handcrafted surfboard panel or ocean chandelier tells a guest three things before they read a word: this host cares about detail, this space is unique, and staying here will be an experience worth sharing. That's the conversion logic that drives bookings.",
+        body: "A panel or chandelier tells a guest: this host cares about detail, this space is unique, and staying here will be an experience worth sharing.",
       },
       {
         heading: "The review effect",
-        body: "Properties with Handycor pieces consistently receive unsolicited mentions in reviews. Guests photograph the pieces and tag the property. The artwork becomes part of the property's social media presence — user-generated content that costs nothing and sells continuously.",
+        body: "Guests mention interior elements in reviews spontaneously. They photograph and tag the property. The art becomes part of the property's social media presence — user-generated content that sells continuously.",
       },
       {
         heading: "Sizing for vacation rentals",
-        body: "For single-property hosts, we recommend starting with one statement piece: a decorative surfboard for the main living wall, or a shark chandelier for the dining area. This single investment transforms the listing photography and guest experience. We offer a Superhost consultation service to help you choose the right piece for your space.",
+        body: "We recommend starting with one statement piece: a board for the main wall or a shark chandelier for the dining area.",
       },
     ],
     relatedSlugs: ["outdoor-shower-ideas", "surfboard-shower-panels"],
@@ -173,23 +173,23 @@ const articles: Record<string, {
     content: [
       {
         heading: "The authenticity principle",
-        body: "The best coastal hotels feel like they belong to their place. Materials are local or contextual. Art references the specific ocean, culture and landscape — not generic beach imagery. Guests can feel the difference between a hotel that was designed for a coast and one that was designed to look coastal.",
+        body: "The best coastal hotels feel like they belong to their place. Materials are local or contextual. Art references the specific ocean and culture — not generic beach imagery.",
       },
       {
         heading: "Restraint and specificity",
-        body: "Coastal design works through restraint. One extraordinary handcrafted piece per zone, surrounded by considered simplicity. A lobby with a single 3m shark chandelier and clean, tonal walls outperforms a lobby stuffed with shells, ropes and generic maritime prints.",
+        body: "One extraordinary handcrafted piece per zone, surrounded by considered simplicity. A lobby with a single 2m shark and clean walls outperforms a lobby filled with shells and ropes.",
       },
       {
         heading: "Texture over colour",
-        body: "The most sophisticated coastal interiors lead with texture, not colour. Raw timber, brushed linen, hand-shaped fibreglass, natural stone. Colour follows — soft, drawn from the natural palette of the specific coast: warm sand, cool water, bleached driftwood.",
+        body: "Raw timber, linen, natural stone. Colour follows — soft, drawn from the natural palette of the coast.",
       },
       {
         heading: "The handcraft signal",
-        body: "Handcrafted objects communicate investment and care in a way that manufactured pieces cannot. Guests intuitively understand the difference. A handcrafted chandelier or hand-painted panel signals that the owners chose this object deliberately — it wasn't specified from a catalogue. That signal builds trust and perceived value.",
+        body: "Handcrafted objects communicate investment and care. Guests intuitively understand the difference. That signal builds trust and perceived value.",
       },
       {
-        heading: "Working with Handycor on hospitality projects",
-        body: "We work from brief through to installation on hospitality projects. Our process: initial consultation, custom concept development, material sign-off, production (4–10 weeks depending on scope), delivery and installation support. We supply full specification sheets for FF&E documentation.",
+        heading: "Working with Handycor",
+        body: "From brief to installation. Consultation → concept → material sign-off → production (4–6 weeks) → delivery and installation support.",
       },
     ],
     relatedSlugs: ["ocean-lighting-restaurants", "decorative-surfboards-interior"],
