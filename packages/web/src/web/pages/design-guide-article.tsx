@@ -89,19 +89,19 @@ const articles: Record<string, {
     content: [
       {
         heading: "The rise of sculptural lighting in hospitality",
-        body: "Restaurant interiors are under more scrutiny than ever. With every diner a potential food photographer, the visual backdrop of a meal matters as much as the menu. Sculptural lighting — pieces that are as much art installation as light fixture — has become the defining investment for restaurants that want to be talked about.",
+        body: "Every guest is a potential photographer. Sculptural lighting has become the defining investment for restaurants that want to be talked about.",
       },
       {
         heading: "Why ocean animals work",
-        body: "Marine life carries universal emotional resonance — wonder, freedom, depth. A handcrafted shark chandelier above the bar creates a conversation that continues long after the meal. It works across dining formats: casual surf restaurants, fine dining seafood, beach clubs, coastal hotels.",
+        body: "Marine life carries universal emotional resonance — wonder, freedom, depth. A handcrafted shark chandelier above the bar creates a conversation that continues long after the meal.",
       },
       {
         heading: "Positioning and scale",
-        body: "Scale is everything with sculptural lighting. Pieces that feel dramatic in a showroom often disappear in a full restaurant. We recommend oversizing by 20–30% from your first instinct. A 2.4m shark above a 6-seat table feels exactly right. Anything smaller reads as decoration rather than statement.",
+        body: "Scale is everything. We recommend oversizing by 20–30% from your first instinct. An 80-inch shark above a 6-seat table feels exactly right.",
       },
       {
         heading: "Working with us on restaurant projects",
-        body: "We've supplied pieces for restaurant groups, beach clubs and hotel F&B spaces across Europe and beyond. For restaurant projects we can produce custom colourways, adapt dimensions for your ceiling height, and supply multiple units for cohesive installations. Lead time: 6–10 weeks.",
+        body: "Custom colourways, dimensions adapted to your ceiling height, multiple units for cohesive installations. Lead time: 6–10 weeks.",
       },
     ],
     relatedSlugs: ["coastal-hospitality-design", "decorative-surfboards-interior"],
