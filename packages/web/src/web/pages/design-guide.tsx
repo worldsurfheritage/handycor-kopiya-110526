@@ -67,7 +67,7 @@ const articles = [
     slug: "outdoor-shower-ideas",
     category: "Surf Life",
     categoryColor: "#7BAEB8",
-    title: "10 Outdoor Shower Ideas for Luxury Hotels & Villas",
+    title: "3 Outdoor Shower Ideas for Luxury Hotels & Villas",
     excerpt: "From tropical garden showers to minimalist poolside designs — how leading hospitality brands create unforgettable outdoor shower experiences.",
     image: "/products/p19.jpg",
     readTime: "6 min read",

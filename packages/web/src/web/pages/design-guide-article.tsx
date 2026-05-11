@@ -25,7 +25,7 @@ const articles: Record<string, {
   "outdoor-shower-ideas": {
     category: "Outdoor Shower Ideas",
     categoryColor: "#7BAEB8",
-    title: "10 Outdoor Shower Ideas for Luxury Hotels & Villas",
+    title: "3 Outdoor Shower Ideas for Luxury Hotels & Villas",
     subtitle: "From tropical garden showers to minimalist poolside designs — how leading hospitality brands create unforgettable outdoor shower experiences.",
     heroImage: "/products/p19.jpg",
     readTime: "6 min read",
@@ -201,7 +201,7 @@ const articles: Record<string, {
 };
 
 const allArticles = [
-  { slug: "outdoor-shower-ideas", title: "10 Outdoor Shower Ideas for Luxury Hotels & Villas", category: "Outdoor Shower Ideas", image: "/products/p19.jpg" },
+  { slug: "outdoor-shower-ideas", title: "3 Outdoor Shower Ideas for Luxury Hotels & Villas", category: "Outdoor Shower Ideas", image: "/products/p19.jpg" },
   { slug: "surfboard-shower-panels", title: "Surfboard Shower Panels: The Statement Piece for Coastal Properties", category: "Surfboard Shower Panels", image: "/products/custom1.jpg" },
   { slug: "ocean-lighting-restaurants", title: "Ocean Animal Lighting: How Restaurants Create Iconic Interiors", category: "Ocean Lighting for Restaurants", image: "/products/p1.jpg" },
   { slug: "decorative-surfboards-interior", title: "Decorative Surfboards as Wall Art: A Designer's Guide", category: "Decorative Surfboards", image: "/products/p4.jpg" },
