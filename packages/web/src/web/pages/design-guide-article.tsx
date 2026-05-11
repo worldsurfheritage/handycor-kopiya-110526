@@ -117,19 +117,19 @@ const articles: Record<string, {
     content: [
       {
         heading: "The golden era of surfing",
-        body: "The 1950s and 60s were the defining decade of modern surf culture. Long, heavy balsa and fiberglass boards shaped by hand, painted with bold geometric designs — each one a unique object made by craftsmen who understood both the ocean and the art of shaping. The Dusty Quiver collection is built on this heritage.",
+        body: "The 1950s and 60s were the defining decade of modern surf culture. The Dusty Quiver collection is built on this heritage.",
       },
       {
         heading: "Why vintage-style boards work in interiors",
-        body: "A hand-shaped longboard from the WSH collection carries instant cultural authority. It tells a story — of a specific era, a specific coast, a specific craft tradition. Hotel lobbies, surf restaurants and branded residences that place a 1960s-style board on the wall are placing history on the wall. That's something a catalogue print can never replicate.",
+        body: "A board in the WSH style carries instant cultural authority. It tells a story — of a specific era, a specific coast, a specific tradition.",
       },
       {
         heading: "Materials and craft",
-        body: "Every board in The Dusty Quiver collection is shaped by hand from paulownia wood or EPS foam cores, glassed with fibreglass and finished with hand-painted designs that reference the visual language of 1950s–60s California and Australia surf culture. Period-accurate graphics, muted tonal palettes, hand-lettered text. Each piece takes 3–5 days to complete.",
+        body: "Every board in the collection is developed and hand-shaped, then painted in the style of 1950s–60s California and Australia surf culture. 3–5 weeks to complete.",
       },
       {
         heading: "Scale and installation",
-        body: "Vintage longboards read best at full scale — 9ft to 11ft. Installed horizontally, they command a wall without cluttering it. A single board in a lobby or restaurant space achieves what a gallery wall of smaller pieces cannot: genuine presence. We advise on placement and can supply custom mounting hardware for permanent installation.",
+        body: "Longboards from 80 to 100 inches. Installed horizontally, they command a wall without cluttering it. A single board in a lobby achieves what a gallery wall of smaller pieces cannot.",
       },
     ],
     relatedSlugs: ["surfboard-shower-panels", "airbnb-vacation-rental-decor"],
