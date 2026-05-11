@@ -75,8 +75,8 @@ const articles = [
   },
   {
     slug: "surfboard-shower-panels",
-    category: "The Dusty Quiver",
-    categoryColor: "#C4855A",
+    category: "Surf Life",
+    categoryColor: "#7A9E87",
     title: "Surfboard Shower Panels: The Statement Piece for Coastal Properties",
     excerpt: "Why interior designers and resort developers are choosing hand-painted surfboard panels as the focal point of outdoor shower areas.",
     image: "/products/custom1.jpg",
