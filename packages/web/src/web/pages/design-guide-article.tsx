@@ -33,23 +33,19 @@ const articles: Record<string, {
     content: [
       {
         heading: "Why outdoor showers matter in luxury hospitality",
-        body: "The outdoor shower has quietly become one of the most photographed and reviewed features in luxury hotels and villas. Guests notice them. They share them. And they remember them long after checkout. In a market where amenities converge, a thoughtfully designed outdoor shower creates genuine differentiation.",
+        body: "The outdoor shower has become one of the most photographed features in luxury hotels and villas. Guests notice them, share them and remember them. A thoughtfully designed outdoor shower creates genuine differentiation.",
       },
       {
         heading: "1. The surfboard panel shower",
-        body: "Hand-painted surfboard panels bring art, texture and coastal identity to outdoor shower spaces. Used vertically as a privacy screen or mounted as a focal backdrop, they work equally well in tropical, Mediterranean and Scandinavian coastal settings. The key is scale — one full-length panel creates more impact than several small pieces.",
+        body: "Surfboard panels bring art, texture and coastal identity to outdoor shower spaces. One full-length panel creates more impact than several small pieces.",
       },
       {
         heading: "2. Natural stone with coastal art",
-        body: "Pair natural limestone or travertine with a single handcrafted element — a carved wooden shower caddy, an ocean animal sculpture, or a painted panel. The contrast between raw stone and artisan craft creates visual tension that feels intentional and premium.",
+        body: "Pair natural limestone or travertine with a single handcrafted element — a surfboard or painted panel. The contrast between raw stone and handcrafted work feels intentional and premium.",
       },
       {
-        heading: "3. Garden integration",
-        body: "The most memorable outdoor showers feel like they grew from the landscape. Surround the space with native plants, use reclaimed timber for framing, and let the shower hardware disappear. The art object — panel, sculpture or carved screen — becomes the punctuation mark.",
-      },
-      {
-        heading: "Specifying for durability",
-        body: "All Handycor outdoor pieces are finished with marine-grade sealant and UV-resistant paint. They're designed for permanent outdoor installation in coastal climates — salt air, high humidity, direct sun. For B2B projects, we supply full material specifications and installation guides.",
+        heading: "Durability",
+        body: "All Handycor outdoor pieces are finished with a specialist UV-filter lacquer. Designed for permanent outdoor installation in coastal climates.",
       },
     ],
     relatedSlugs: ["surfboard-shower-panels", "coastal-hospitality-design"],
