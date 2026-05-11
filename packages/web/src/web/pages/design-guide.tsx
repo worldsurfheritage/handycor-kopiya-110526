@@ -99,7 +99,7 @@ const articles = [
     categoryColor: "#C4855A",
     title: "Vintage Surfboards as Wall Art: The Spirit of 1950s–60s Surf Culture",
     excerpt: "Hand-shaped longboards from the golden era of surfing — how authentic vintage-style boards bring history, character and craftsmanship to hotels, restaurants and coastal residences.",
-    image: "/products/p4.jpg",
+    image: "/products/dusty-quiver-bar.jpg",
     readTime: "5 min read",
     relatedProduct: { label: "View Surfboard Collection", href: "/decorative-surfboards" },
   },
