@@ -13,7 +13,7 @@ function FadeSection({ children, style = {} }: { children: React.ReactNode; styl
 
 const categories = [
   {
-    slug: "surf-life",
+    slug: "surfboard-shower-panels",
     title: "Surf Life · Collection 03",
     iconLabel: "01",
     description: "Design strategies for luxury outdoor shower spaces in hotels, villas and coastal resorts. Surfboard panels as the statement focal piece.",
@@ -21,7 +21,7 @@ const categories = [
     bg: "#EFF6F8",
   },
   {
-    slug: "the-dusty-quiver",
+    slug: "decorative-surfboards-interior",
     title: "The Dusty Quiver · Collection 01",
     iconLabel: "02",
     description: "Large-format hand-painted surfboard wall art for hotel lobbies, surf retail and branded residences. Custom dimensions and branding.",
@@ -29,7 +29,7 @@ const categories = [
     bg: "#F9F0E8",
   },
   {
-    slug: "ocean-lights",
+    slug: "ocean-lighting-restaurants",
     title: "Ocean Lights · Collection 02",
     iconLabel: "03",
     description: "Sculptural ocean animal chandeliers for restaurant interiors, beach clubs and hotel F&B spaces. Sizing, placement, custom options.",
