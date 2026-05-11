@@ -89,7 +89,7 @@ const articles = [
     categoryColor: "#7BAEB8",
     title: "Ocean Animal Lighting: How Restaurants Create Iconic Interiors",
     excerpt: "Shark chandeliers, whale pendants, manta ray sculptures — handcrafted ocean lighting is reshaping restaurant and bar design.",
-    image: "/products/p1.jpg",
+    image: "/products/ocean-lights-whale-full.jpg",
     readTime: "7 min read",
     relatedProduct: { label: "Explore Ocean Lighting", href: "/ocean-lighting" },
   },
