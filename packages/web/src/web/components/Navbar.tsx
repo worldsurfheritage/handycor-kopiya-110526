@@ -11,6 +11,7 @@ const collections = [
 const navLinks = [
   { label: "Our Work", href: "/our-work" },
   { label: "Design Guide", href: "/design-guide" },
+  { label: "Journal", href: "/journal" },
   { label: "About", href: "/#about" },
   { label: "Contact", href: "/contact" },
 ];
