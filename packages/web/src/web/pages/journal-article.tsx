@@ -19,6 +19,7 @@ const articles: Record<string, {
   subtitle: string;
   heroImage: string;
   readTime: string;
+  date: string;
   softCta: { label: string; href: string };
   content: { heading?: string; body: string }[];
   prevSlug?: string;
@@ -31,6 +32,7 @@ const articles: Record<string, {
     subtitle: "The psychology of shareable design — what separates rooms that get posted from rooms that get forgotten.",
     heroImage: "/journal/journal-photography.png",
     readTime: "5 min read",
+    date: "May 2025",
     softCta: { label: "Explore our collections", href: "/our-work" },
     content: [
       {
@@ -67,6 +69,7 @@ const articles: Record<string, {
     subtitle: "More décor is not more impact. The case for restraint — and why one handcrafted piece does what twenty accessories cannot.",
     heroImage: "/journal/journal-one-piece.png",
     readTime: "6 min read",
+    date: "May 2025",
     softCta: { label: "View shower panel collection", href: "/shower-panels" },
     content: [
       {
@@ -104,6 +107,7 @@ const articles: Record<string, {
     subtitle: "Freedom, craft, community, impermanence. Why the original surf aesthetic still sets the benchmark for coastal hospitality.",
     heroImage: "/journal/journal-surf-culture.png",
     readTime: "7 min read",
+    date: "May 2025",
     softCta: { label: "Explore decorative surfboards", href: "/decorative-surfboards" },
     content: [
       {
@@ -166,6 +170,25 @@ export default function JournalArticlePage() {
         canonical={`https://probing-salute424.runable.site/journal/${slug}`}
         ogImage={`https://probing-salute424.runable.site${article.heroImage}`}
       />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": article.title,
+        "description": article.subtitle,
+        "image": `https://probing-salute424.runable.site${article.heroImage}`,
+        "author": {
+          "@type": "Person",
+          "name": "Igor Bilous",
+          "url": "https://probing-salute424.runable.site"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Handycor",
+          "url": "https://probing-salute424.runable.site"
+        },
+        "datePublished": "2025-05-01",
+        "mainEntityOfPage": `https://probing-salute424.runable.site/journal/${slug}`
+      })}} />
 
       {/* Back nav */}
       <div style={{ paddingTop: 100, maxWidth: 780, margin: "0 auto", padding: "100px 24px 0" }}>
@@ -224,13 +247,35 @@ export default function JournalArticlePage() {
             {article.subtitle}
           </p>
           <div style={{
-            fontFamily: "'Inter', sans-serif",
-            fontSize: 12,
-            color: "#B0A89A",
-            marginTop: 16,
+            display: "flex",
+            alignItems: "center",
+            gap: 16,
+            marginTop: 20,
             marginBottom: 40,
+            fontFamily: "'Inter', sans-serif",
+            fontSize: 13,
+            color: "#B0A89A",
           }}>
-            {article.readTime}
+            <div style={{
+              width: 32,
+              height: 32,
+              borderRadius: "50%",
+              background: "#E5DED2",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              fontWeight: 600,
+              fontSize: 12,
+              color: "#7A6F63",
+              flexShrink: 0,
+            }}>IB</div>
+            <div>
+              <span style={{ color: "#4A4740", fontWeight: 500 }}>Igor Bilous</span>
+              <span style={{ margin: "0 8px" }}>·</span>
+              <span>{article.date}</span>
+              <span style={{ margin: "0 8px" }}>·</span>
+              <span>{article.readTime}</span>
+            </div>
           </div>
         </FadeSection>
 
