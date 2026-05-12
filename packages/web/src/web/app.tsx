@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import HomePage from "./pages/index";
 import ShowerPanelsPage from "./pages/shower-panels";
+import SurfLifePage from "./pages/surf-life";
 import OceanLightingPage from "./pages/ocean-lighting";
 import DecorativeSurfboardsPage from "./pages/decorative-surfboards";
 import ContactPage from "./pages/contact";
@@ -19,7 +20,7 @@ export default function App() {
         <Switch>
           <Route path="/" component={HomePage} />
           <Route path="/shower-panels" component={ShowerPanelsPage} />
-          <Route path="/surf-life" component={ShowerPanelsPage} />
+          <Route path="/surf-life" component={SurfLifePage} />
           <Route path="/ocean-lighting" component={OceanLightingPage} />
           <Route path="/decorative-surfboards" component={DecorativeSurfboardsPage} />
           <Route path="/design-guide" component={DesignGuidePage} />
