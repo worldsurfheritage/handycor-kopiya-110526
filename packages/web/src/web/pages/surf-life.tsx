@@ -23,7 +23,7 @@ const categories = [
     image: "/products/p19.jpg",
     gallery: [
       { src: "/products/p7.jpg", label: "Surfboard Panel — Outdoor Installation" },
-      { src: "/products/p18.jpg", label: "Shower Panel — Beach House" },
+      { src: "/surf-life/shower-hero.jpg", label: "Shower Panel — Poolside" },
       { src: "/products/custom1.jpg", label: "Tropical Outdoor Shower Panel" },
       { src: "/products/custom3.jpg", label: "Coastal Shower Panel" },
     ],
