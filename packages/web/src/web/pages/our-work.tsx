@@ -88,7 +88,7 @@ const projects = [
       "A striking white whale ceiling light installed as the centrepiece of this surf and lifestyle boutique. Clean lines, coastal energy — exactly what the space needed.",
     highlight: "White whale ceiling light",
     photos: [
-      { src: "/work/midtown-shop.jpg", caption: "Full shop interior — whale light as the centrepiece", position: "top" },
+      { src: "/work/midtown-shop.jpg", caption: "Full shop interior — whale light as the centrepiece", position: "center 25%" },
     ],
     tags: ["Ocean Lighting", "Retail"],
     url: "https://maps.google.com/?q=Midtown+Surf+Shop",
