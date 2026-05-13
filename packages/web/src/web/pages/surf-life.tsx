@@ -53,11 +53,16 @@ const categories = [
     title: "Surfboard billiard & pool table lights",
     description:
       "Surfboard-shaped pendant lights designed for billiard tables, bar areas, and hospitality spaces. Functional lighting with the soul of surf culture — a piece that changes the entire character of a room.",
-    image: "/products/p18.jpg",
-    gallery: [],
+    image: "/surf-life/billiard-1.jpg",
+    gallery: [
+      "/surf-life/billiard-1.jpg",
+      "/surf-life/billiard-2.jpg",
+      "/surf-life/billiard-3.jpg",
+      "/surf-life/billiard-4.jpg",
+      "/surf-life/billiard-5.jpg",
+    ],
     cta: { label: "Enquire About Billiard Lights", href: "/contact?interest=billiard-lights" },
     color: "#7A9E87",
-    comingSoon: true,
   },
 ];
 
