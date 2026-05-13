@@ -48,7 +48,7 @@ export default function JournalPage() {
       <SEO
         title="Journal — Handycor | Coastal Hospitality Design"
         description="Essays on coastal hospitality design, the psychology of memorable interiors, and the craft objects that define a place."
-        canonical="https://probing-salute424.runable.site/journal"
+        canonical="https://handycor.com/journal"
       />
 
       {/* Hero */}

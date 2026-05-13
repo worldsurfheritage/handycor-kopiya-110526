@@ -34,16 +34,16 @@ export default function OceanLightingPage() {
       <SEO
         title="Ocean Lights — Handcrafted Ocean Animal Lighting | Handycor"
         description="Handmade shark, whale, ray and ocean-inspired lighting for restaurants, cafés and coastal hospitality spaces. Custom orders, worldwide delivery."
-        canonical="https://probing-salute424.runable.site/ocean-lighting"
-        ogImage="https://probing-salute424.runable.site/products/ocean-lights-v2.jpg"
+        canonical="https://handycor.com/ocean-lighting"
+        ogImage="https://handycor.com/products/ocean-lights-v2.jpg"
         schema={{
           "@context": "https://schema.org",
           "@type": "Product",
           "name": "Ocean Lights — Ocean Animal Lighting Collection",
           "description": "Handmade shark, whale, manta ray and ocean-inspired chandeliers and pendant lights for restaurants, beach clubs and coastal hospitality spaces. Custom sizes and species available.",
-          "image": "https://probing-salute424.runable.site/products/ocean-lights-v2.jpg",
+          "image": "https://handycor.com/products/ocean-lights-v2.jpg",
           "brand": { "@type": "Brand", "name": "Handycor" },
-          "url": "https://probing-salute424.runable.site/ocean-lighting",
+          "url": "https://handycor.com/ocean-lighting",
           "offers": {
             "@type": "Offer",
             "availability": "https://schema.org/InStock",

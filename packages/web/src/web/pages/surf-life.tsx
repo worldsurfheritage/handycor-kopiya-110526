@@ -67,8 +67,8 @@ export default function SurfLifePage() {
       <SEO
         title="Surf Life Collection — Showers, Mirrors & Billiard Lights | Handycor"
         description="The Surf Life collection by Handycor: custom surfboard shower panels, surfboard mirrors, and billiard lights for coastal hospitality properties."
-        canonical="https://probing-salute424.runable.site/surf-life"
-        ogImage="https://probing-salute424.runable.site/products/p19.jpg"
+        canonical="https://handycor.com/surf-life"
+        ogImage="https://handycor.com/products/p19.jpg"
       />
 
       {/* Hero */}

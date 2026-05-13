@@ -25,14 +25,14 @@ export default function DecorativeSurfboardsPage() {
       <SEO
         title="The Dusty Quiver — Vintage Decorative Surfboards | Handycor"
         description="Handcrafted decorative surfboards inspired by real surf history. 53 designs for interiors, lobbies, restaurants and coastal spaces. Ships worldwide."
-        canonical="https://probing-salute424.runable.site/decorative-surfboards"
-        ogImage="https://probing-salute424.runable.site/products/p4.jpg"
+        canonical="https://handycor.com/decorative-surfboards"
+        ogImage="https://handycor.com/products/p4.jpg"
         schema={{
           "@context": "https://schema.org",
           "@type": "Product",
           "name": "The Dusty Quiver — Decorative Surfboards Collection",
           "description": "Handcrafted decorative surfboards inspired by real surf history. 53 designs for hotel lobbies, restaurants, surf shops and coastal interiors. Custom dimensions available.",
-          "image": "https://probing-salute424.runable.site/products/p4.jpg",
+          "image": "https://handycor.com/products/p4.jpg",
           "brand": { "@type": "Brand", "name": "Handycor" },
           "url": "https://worldsurfheritage.com",
           "offers": {

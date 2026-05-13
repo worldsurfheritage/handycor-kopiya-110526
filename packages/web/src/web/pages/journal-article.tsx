@@ -167,27 +167,27 @@ export default function JournalArticlePage() {
       <SEO
         title={`${article.title} — Handycor Journal`}
         description={article.subtitle}
-        canonical={`https://probing-salute424.runable.site/journal/${slug}`}
-        ogImage={`https://probing-salute424.runable.site${article.heroImage}`}
+        canonical={`https://handycor.com/journal/${slug}`}
+        ogImage={`https://handycor.com${article.heroImage}`}
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": article.title,
         "description": article.subtitle,
-        "image": `https://probing-salute424.runable.site${article.heroImage}`,
+        "image": `https://handycor.com${article.heroImage}`,
         "author": {
           "@type": "Person",
           "name": "Igor Bilous",
-          "url": "https://probing-salute424.runable.site"
+          "url": "https://handycor.com"
         },
         "publisher": {
           "@type": "Organization",
           "name": "Handycor",
-          "url": "https://probing-salute424.runable.site"
+          "url": "https://handycor.com"
         },
         "datePublished": "2025-05-01",
-        "mainEntityOfPage": `https://probing-salute424.runable.site/journal/${slug}`
+        "mainEntityOfPage": `https://handycor.com/journal/${slug}`
       })}} />
 
       {/* Back nav */}

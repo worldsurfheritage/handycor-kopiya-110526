@@ -103,8 +103,8 @@ export default function OurWorkPage() {
       <SEO
         title="Our Work — Real Projects for Restaurants, Hotels & Surf Venues | Handycor"
         description="See how Handycor pieces look in real spaces — Vampire Penguin, Johnny Mangos Tiki Bar, Ten Prime Seafood and more. Custom lighting, tables and coastal decor."
-        canonical="https://probing-salute424.runable.site/our-work"
-        ogImage="https://probing-salute424.runable.site/work/vampire-penguin-interior.jpg"
+        canonical="https://handycor.com/our-work"
+        ogImage="https://handycor.com/work/vampire-penguin-interior.jpg"
       />
       {/* Hero */}
       <section

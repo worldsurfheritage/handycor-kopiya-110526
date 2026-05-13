@@ -1299,8 +1299,8 @@ export default function HomePage() {
       <SEO
         title="Handycor — Handmade Coastal Decor & Lighting for Hotels, Restaurants and Properties"
         description="Custom surf-inspired decor, ocean animal lighting and surfboard shower panels for hospitality spaces. B2B orders, international shipping. Handmade in Ukraine."
-        canonical="https://probing-salute424.runable.site/"
-        ogImage="https://probing-salute424.runable.site/products/p19.jpg"
+        canonical="https://handycor.com/"
+        ogImage="https://handycor.com/products/p19.jpg"
       />
       <Hero />
       <WhoWeWorkWith />
