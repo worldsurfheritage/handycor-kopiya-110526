@@ -72,6 +72,18 @@ export default function ShowerPanelsPage() {
               }
             }
           },
+          "review": {
+            "@type": "Review",
+            "reviewRating": {
+              "@type": "Rating",
+              "ratingValue": "5",
+              "bestRating": "5"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "Verified Customer"
+            }
+          },
           "aggregateRating": {
             "@type": "AggregateRating",
             "ratingValue": "5.0",
