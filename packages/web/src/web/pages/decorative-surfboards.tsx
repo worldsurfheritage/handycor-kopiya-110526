@@ -39,7 +39,36 @@ export default function DecorativeSurfboardsPage() {
             "@type": "Offer",
             "availability": "https://schema.org/InStock",
             "priceCurrency": "USD",
-            "seller": { "@type": "Organization", "name": "Handycor" }
+            "seller": { "@type": "Organization", "name": "Handycor" },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy",
+              "applicableCountry": "US",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+              "merchantReturnDays": 30,
+              "returnMethod": "https://schema.org/ReturnByMail",
+              "returnFees": "https://schema.org/FreeReturn"
+            },
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "value": "0",
+                "currency": "USD"
+              },
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "US"
+              },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 14,
+                  "maxValue": 30,
+                  "unitCode": "DAY"
+                }
+              }
+            }
           },
           "aggregateRating": {
             "@type": "AggregateRating",
