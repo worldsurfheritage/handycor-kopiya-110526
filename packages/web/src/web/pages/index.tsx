@@ -1098,7 +1098,7 @@ function About() {
           <ImgPlaceholder
             label="Workshop · Handmade Production · Coastal Decor"
             height={420}
-            src="/products/p3.jpg"
+            src="/products/igor-workshop.jpg"
           />
         </div>
         <div>
