@@ -1,6 +1,7 @@
 import { Link, useParams } from "wouter";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useFadeIn } from "../hooks/useFadeIn";
+import SEO from "../components/SEO";
 
 function FadeSection({ children, style = {} }: { children: React.ReactNode; style?: React.CSSProperties }) {
   const ref = useFadeIn();
@@ -223,6 +224,11 @@ export default function DesignGuideArticlePage() {
 
   return (
     <div style={{ backgroundColor: "var(--color-bg)", minHeight: "100vh" }}>
+      <SEO
+        title={`${article.title} | Handycor`}
+        description={article.subtitle}
+        canonical={`https://handycor.com/design-guide/${slug}`}
+      />
       {/* Back nav */}
       <div style={{ maxWidth: 800, margin: "0 auto", padding: "120px 24px 0" }}>
         <Link href="/design-guide">

@@ -26,6 +26,12 @@
   </url>
 
   <url>
+    <loc>https://handycor.com/surf-life</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://handycor.com/our-work</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -35,6 +41,48 @@
     <loc>https://handycor.com/design-guide</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://handycor.com/design-guide/outdoor-shower-ideas</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://handycor.com/design-guide/surfboard-shower-panels</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://handycor.com/design-guide/ocean-lighting-restaurants</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://handycor.com/design-guide/decorative-surfboards-interior</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://handycor.com/design-guide/airbnb-vacation-rental-decor</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://handycor.com/design-guide/coastal-hospitality-design</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://handycor.com/journal</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
 
   <url>

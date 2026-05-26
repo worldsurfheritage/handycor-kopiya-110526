@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { useFadeIn } from "../hooks/useFadeIn";
 import { ArrowRight } from "lucide-react";
+import SEO from "../components/SEO";
 
 function FadeSection({ children, style = {} }: { children: React.ReactNode; style?: React.CSSProperties }) {
   const ref = useFadeIn();
@@ -128,6 +129,11 @@ const articles = [
 export default function DesignGuidePage() {
   return (
     <div style={{ backgroundColor: "var(--color-bg)", minHeight: "100vh" }}>
+      <SEO
+        title="Coastal Design Guide for Hotels, Restaurants & Airbnb | Handycor"
+        description="Ideas, practical guides and design strategies for surfboard shower panels, ocean animal lighting, decorative surfboards and custom coastal decor for hotels, restaurants and vacation rentals."
+        canonical="https://handycor.com/design-guide"
+      />
 
       {/* ── HERO ── */}
       <div style={{ paddingTop: 140, paddingBottom: 0, paddingLeft: 24, paddingRight: 24, maxWidth: 1280, margin: "0 auto" }}>
